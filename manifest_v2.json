@@ -7,10 +7,11 @@
     "preview": [
       "media/预览图显示.png",
       "media/多种公式选择.png",
-      "media/自定义收藏.png"
+      "media/自定义收藏.png",
+      "media/公式检索.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/公式库封面4.png",
+    "cover": "media/公式库封面.png",
     "author": [
       {
         "name": "TM_cat",
@@ -21,29 +22,103 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.4",
-      "file_name": "downloads/mf-rw5-1.4-release.rpk",
-      "versionCode": 4
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "修复了部分含S（中层）公式显示异常的问题\n添加了三阶WV,VLS,COLL,四阶O特，P特等公式\n添加了OLL.PLL的检索功能"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.4",
-      "file_name": "downloads/mf-rw5-1.4-release.rpk",
-      "versionCode": 4
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "修复了部分含S（中层）公式显示异常的问题\n添加了三阶WV,VLS,COLL,四阶O特，P特等公式\n添加了OLL.PLL的检索功能"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.4",
-      "file_name": "downloads/mf-rw5-1.4-release.rpk",
-      "versionCode": 4
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "修复了部分含S（中层）公式显示异常的问题\n添加了三阶WV,VLS,COLL,四阶O特，P特等公式\n添加了OLL.PLL的检索功能"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.4",
-      "file_name": "downloads/mf-pro-1.4-release.rpk",
-      "versionCode": 4
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5-xmb9p.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "修复了部分含S（中层）公式显示异常的问题\n添加了三阶WV,VLS,COLL,四阶O特，P特等公式\n添加了OLL.PLL的检索功能"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.4",
-      "file_name": "downloads/mf-pro-1.4-release.rpk",
-      "versionCode": 4
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5-xmb9p.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "修复了部分含S（中层）公式显示异常的问题\n添加了三阶WV,VLS,COLL,四阶O特，P特等公式\n添加了OLL.PLL的检索功能"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5-xmb10.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "加入了对小米手环的支持"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5-xmb10.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "加入了对小米手环的支持"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5-xmb10.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "加入了对小米手环的支持"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.5",
+      "file_name": "downloads/com.tmcat.formulalib.release.1.5-xmb10.rpk",
+      "versionCode": 6,
+      "updatelogs": [
+        {
+          "version": "1.5",
+          "content": "加入了对小米手环的支持"
+        }
+      ]
     }
   },
   "ext": {}
